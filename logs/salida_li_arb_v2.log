@@ -1,0 +1,31 @@
+[OK] Verificacion zeta'(2) = [-0.9375482543158437537025740945... (rad=7.01e-89)
+
+=== AUDITORIA CERTIFICADA DE lambda_n | 300 bits (~90.3 dig) | barra rel < 1e-75 ===
+
+Referencia Taylor via Stieltjes hasta n=20 a 450 bits lista en 31.62 ms
+
+n =   1 | r_heur = 0.500000 | t_int = 13.48s
+   Integral : [0.0230957089661210338143102479064952916... +/- 2.32e-87 (rel: 1.00e-85, 85.0 dig)
+   Taylor   : [0.0230957089661210338143102479064952916... +/- 8.83e-136 (rel: 3.82e-134, 133.4 dig)
+   overlaps : True | rel_rad < 1e-75: True | diff_mpmath: ~20.4 dig | lambda_1 > 0: True
+
+n =   2 | r_heur = 0.500000 | t_int = 13.31s
+   Integral : [0.0923457352280466703857284861920678867... +/- 6.06e-87 (rel: 6.57e-86, 85.2 dig)
+   Taylor   : [0.0923457352280466703857284861920678867... +/- 3.75e-135 (rel: 4.06e-134, 133.4 dig)
+   overlaps : True | rel_rad < 1e-75: True | diff_mpmath: ~20.2 dig | lambda_2 > 0: True
+
+n =   5 | r_heur = 0.666667 | t_int = 24.85s
+   Integral : [0.5755427144611774524311064054928638335... +/- 2.60e-86 (rel: 4.51e-86, 85.3 dig)
+   Taylor   : [0.5755427144611774524311064054928638335... +/- 5.95e-134 (rel: 1.03e-133, 133.0 dig)
+   overlaps : True | rel_rad < 1e-75: True | diff_mpmath: ~21.0 dig | lambda_5 > 0: True
+
+n =  10 | r_heur = 0.818182 | t_int = 50.04s
+   Integral : [2.2793393631931577436930340573684453380... +/- 7.36e-86 (rel: 3.23e-86, 85.5 dig)
+   Taylor   : [2.2793393631931577436930340573684453380... +/- 1.88e-132 (rel: 8.24e-133, 132.1 dig)
+   overlaps : True | rel_rad < 1e-75: True | diff_mpmath: ~20.5 dig | lambda_10 > 0: True
+
+n =  20 | r_heur = 0.904762 | t_int = 106.21s
+   Integral : [8.7692768720932151295994613534472022283... +/- 2.51e-85 (rel: 2.87e-86, 85.5 dig)
+   Taylor   : [8.7692768720932151295994613534472022283... +/- 1.65e-129 (rel: 1.88e-130, 129.7 dig)
+   overlaps : True | rel_rad < 1e-75: True | diff_mpmath: ~20.0 dig | lambda_20 > 0: True
+

@@ -1,0 +1,48 @@
+[OK] Verificacion zeta'(2) = [-0.9375482543158437537025740945... (rad=7.01e-89)
+
+=== AUDITORIA CERTIFICADA DE lambda_n | 300 bits (~90.3 dig) | barra rel < 1e-75 ===
+
+Referencia Taylor via Stieltjes hasta n=100 a 450 bits lista en 633.13 ms
+
+   I1 rad=4.11e-88 | I2 rad=6.87e-87
+n =   1 | r_heur = 0.500000 | t_int = 13.36s
+   Integral : [0.0230957089661210338143102479064952916... +/- 2.32e-87 (rel: 1.00e-85, 85.0 dig)
+   Taylor   : [0.0230957089661210338143102479064952916... +/- 8.83e-136 (rel: 3.82e-134, 133.4 dig)
+   overlaps : True | rel_rad < 1e-75: True | diff_mpmath: ~20.4 dig | lambda_1 > 0: True
+
+   I1 rad=5.05e-88 | I2 rad=9.02e-87
+n =   2 | r_heur = 0.500000 | t_int = 13.25s
+   Integral : [0.0923457352280466703857284861920678867... +/- 6.06e-87 (rel: 6.57e-86, 85.2 dig)
+   Taylor   : [0.0923457352280466703857284861920678867... +/- 3.75e-135 (rel: 4.06e-134, 133.4 dig)
+   overlaps : True | rel_rad < 1e-75: True | diff_mpmath: ~20.2 dig | lambda_2 > 0: True
+
+   I1 rad=1.66e-87 | I2 rad=1.44e-86
+n =   5 | r_heur = 0.666667 | t_int = 24.64s
+   Integral : [0.5755427144611774524311064054928638335... +/- 2.60e-86 (rel: 4.51e-86, 85.3 dig)
+   Taylor   : [0.5755427144611774524311064054928638335... +/- 5.95e-134 (rel: 1.03e-133, 133.0 dig)
+   overlaps : True | rel_rad < 1e-75: True | diff_mpmath: ~21.0 dig | lambda_5 > 0: True
+
+   I1 rad=7.69e-87 | I2 rad=3.03e-86
+n =  10 | r_heur = 0.818182 | t_int = 50.58s
+   Integral : [2.2793393631931577436930340573684453380... +/- 7.36e-86 (rel: 3.23e-86, 85.5 dig)
+   Taylor   : [2.2793393631931577436930340573684453380... +/- 1.88e-132 (rel: 8.24e-133, 132.1 dig)
+   overlaps : True | rel_rad < 1e-75: True | diff_mpmath: ~20.5 dig | lambda_10 > 0: True
+
+   I1 rad=3.97e-86 | I2 rad=7.82e-86
+n =  20 | r_heur = 0.904762 | t_int = 106.26s
+   Integral : [8.7692768720932151295994613534472022283... +/- 2.51e-85 (rel: 2.87e-86, 85.5 dig)
+   Taylor   : [8.7692768720932151295994613534472022283... +/- 1.65e-129 (rel: 1.88e-130, 129.7 dig)
+   overlaps : True | rel_rad < 1e-75: True | diff_mpmath: ~20.0 dig | lambda_20 > 0: True
+
+   I1 rad=1.28e-85 | I2 rad=2.25e-85
+n =  50 | r_heur = 0.942687 | t_int = 178.58s
+   Integral : [43.531096488374019298951969984861568614... +/- 2.03e-84 (rel: 4.66e-86, 85.3 dig)
+   Taylor   : [43.531096488374019298951969984861568614... +/- 1.69e-120 (rel: 3.89e-122, 121.4 dig)
+   overlaps : True | rel_rad < 1e-75: True | diff_mpmath: ~20.7 dig | lambda_50 > 0: True
+
+   I1 rad=3.26e-85 | I2 rad=7.02e-85
+n = 100 | r_heur = 0.974981 | t_int = 258.55s
+   Integral : [118.60377537679132992736469839793792693... +/- 4.02e-84 (rel: 3.39e-86, 85.5 dig)
+   Taylor   : [118.60377537679132992736469839793792693... +/- 2.02e-105 (rel: 1.70e-107, 106.8 dig)
+   overlaps : True | rel_rad < 1e-75: True | diff_mpmath: ~20.3 dig | lambda_100 > 0: True
+
