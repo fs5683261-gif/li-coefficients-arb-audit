@@ -5,7 +5,7 @@ A rigorous ball-arithmetic (Arb) audit of the Li coefficients
 that agree to ~85 digits and a certified relative radius below 10⁻⁷⁵
 at every n.
 
-Author: Serafín Camacho II
+Author: Serafin Soria Camacho
 
 ## Results
 
@@ -34,8 +34,10 @@ Full run (`--alto`, n = 1…100): 649 s. Standard run (n ≤ 20): 208 s.
 λₙ = (1 / (π rⁿ⁻¹)) · Re ∫₀^π e^(−i(n−1)θ) · (ξ′/ξ)(1/(1 − re^{iθ})) / (1 − re^{iθ})² dθ,
 
 evaluated with `acb.integral` (Arb), splitting the interval at 1 − r.
-The radius r is chosen heuristically near the stationary point
-r ≈ (n−1)/(n+1), refined by Newton iteration, and asserted ≤ 0.98.
+The radius r starts near the stationary point of the model bound,
+r ≈ (n−1)/(n+1), and is refined by Newton iteration on the full bound,
+whose logarithmic factor lowers it (r = (n−1)/(n+1+1/L), with
+L = log(1/(2π(1−r)))), and asserted ≤ 0.98.
 ζ′(s) inside the integrand is evaluated by a certified
 Euler–Maclaurin evaluator (`dzeta_certificado`, exact Bernoulli
 numbers via `Fraction`, rigorous remainder bound), validated against
@@ -67,9 +69,10 @@ python3 chequeo_taylor_li.py                   # independent mpmath check
 
 The integral formula requires ξ(s) to have no zeros in the disk
 |s − 1/(1−r²)| ≤ r/(1−r²). For r ≤ 0.98 this disk satisfies
-Re(s) ≥ 0.505 and |Im(s)| ≤ 25, a condition that holds without
-assuming the Riemann Hypothesis, supported by the published
-verification of the zeros up to height 3×10¹² (Platt–Trudgian, 2021).
+Re(s) ≥ 0.505 and |Im(s)| ≤ 25, so only the classical verification of
+the zeros up to height 25 is needed — a condition that holds without
+assuming the Riemann Hypothesis. The published verification reaches
+3×10¹² (Platt–Trudgian, 2021), far beyond what is needed here.
 
 Certifying λₙ > 0 for finitely many n (n ≤ 100) is **not** new
 evidence about the Riemann Hypothesis: that would require λₙ > 0
